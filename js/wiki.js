@@ -1,5 +1,6 @@
 for (const el of document.querySelectorAll('.wk_hider_title')) {
  const box=el.parentElement.parentElement;
+ box.classList.replace('wk_hider_box_opened','wk_hider_box');
  el.tabIndex=0;
  el.setAttribute('role','button');
  const sync=()=>el.setAttribute('aria-expanded',box.classList.contains('wk_hider_box_opened'));

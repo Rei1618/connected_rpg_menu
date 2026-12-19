@@ -26,7 +26,7 @@ dialog{background:#16191d;color:white;border:0;padding:0;width:96vw;max-width:96
 dialog::backdrop{background:#000c}
 dialog nav{display:flex;justify-content:center;align-items:center;gap:8px;padding:8px}
 dialog button{background:#343e49;color:white;border:0;border-radius:5px;padding:8px 14px;font-size:16px;cursor:pointer}
-dialog div{overflow:auto;max-height:78dvh;overscroll-behavior:contain}
+dialog div{overflow:auto;max-height:86dvh;overscroll-behavior:contain}
 dialog img{display:block;margin:auto;max-width:none!important;touch-action:pan-x pan-y pinch-zoom}
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:640px){header{font-size:13px}header nav{width:100%;gap:6px}header nav a+a{padding-left:6px}.round{grid-template-columns:repeat(3,1fr);font-size:12px}.public{grid-template-columns:repeat(2,1fr)}.restored:has(col:nth-child(3)){min-width:550px}.restored:has(col:nth-child(2)){min-width:460px}}
